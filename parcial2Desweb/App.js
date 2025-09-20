@@ -404,7 +404,7 @@ const styles = StyleSheet.create({
   // Estilos para detalles
   contenedorDetalles: {
     flex: 1,
-    backgroundColor: '#f8f9fa',
+    backgroundColor: '#8ad332ff',
   },
   contenedorImagenDetalle: {
     position: 'relative',
